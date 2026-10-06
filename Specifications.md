@@ -16,7 +16,7 @@ All engine modules are documented as specs under `docs/specs/`. Each spec has a 
 | [Audio](https://github.com/amigo-labs/amigo-engine/blob/main/docs/specs/engine/audio.md) | Kira-based audio system |
 | [Input](https://github.com/amigo-labs/amigo-engine/blob/main/docs/specs/engine/input.md) | Keyboard, mouse, gamepad |
 | [Tilemap](https://github.com/amigo-labs/amigo-engine/blob/main/docs/specs/engine/tilemap.md) | Tilemap structures, autotiling |
-| [Pathfinding](https://github.com/amigo-labs/amigo-engine/blob/main/docs/specs/engine/pathfinding.md) | A*, flow fields |
+| [Pathfinding](https://github.com/amigo-labs/amigo-engine/blob/main/docs/specs/engine/pathfinding.md) | A\*, flow fields |
 | [Animation](https://github.com/amigo-labs/amigo-engine/blob/main/docs/specs/engine/animation.md) | Sprite animation state machine |
 | [Camera](https://github.com/amigo-labs/amigo-engine/blob/main/docs/specs/engine/camera.md) | Camera system, scrolling |
 | [UI](https://github.com/amigo-labs/amigo-engine/blob/main/docs/specs/engine/ui.md) | Immediate-mode pixel UI |
@@ -47,6 +47,8 @@ All engine modules are documented as specs under `docs/specs/`. Each spec has a 
 | [GPU Instancing](https://github.com/amigo-labs/amigo-engine/blob/main/docs/specs/engine/gpu-instancing.md) | Batch rendering |
 | [Modding](https://github.com/amigo-labs/amigo-engine/blob/main/docs/specs/engine/modding.md) | Mod support |
 | [Accessibility](https://github.com/amigo-labs/amigo-engine/blob/main/docs/specs/engine/accessibility.md) | Accessibility features |
+| [Rendering Extensions](https://github.com/amigo-labs/amigo-engine/blob/main/docs/specs/engine/rendering-extensions.md) | Sprite rotation and pivots, blend modes, screen-space drawing, Unicode text, shapes, custom post effects (spec) |
+| [Audio Playback Control](https://github.com/amigo-labs/amigo-engine/blob/main/docs/specs/engine/audio-playback.md) | Sound handles, delayed and partial playback, buses, pause (spec) |
 
 ## Game Types
 

@@ -45,13 +45,13 @@ The Tidal Playground is a panel in the Amigo Editor that appears when opening a 
 
 ### Features
 
-- **Play/Stop** with chiptune oscillators
-- **Per-stem controls**: mute/solo, instrument selection, volume
-- **BPM control** (20-300 BPM, live adjustable)
-- **Transforms**: slow, fast, rev
-- **Presets**: save/load instrument configurations
-- **WAV export**: export one cycle as WAV
-- **Live preview**: hear music while editing levels
+*   **Play/Stop** with chiptune oscillators
+*   **Per-stem controls**: mute/solo, instrument selection, volume
+*   **BPM control** (20-300 BPM, live adjustable)
+*   **Transforms**: slow, fast, rev
+*   **Presets**: save/load instrument configurations
+*   **WAV export**: export one cycle as WAV
+*   **Live preview**: hear music while editing levels
 
 ### Instruments
 

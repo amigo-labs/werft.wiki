@@ -7,9 +7,9 @@ which subsystems work end to end and which are not wired into the engine yet.
 
 ## Getting Started
 
-1. **[Installation](Installation)** -- install the CLI and set up your environment
-2. **[Getting Started](Getting-Started)** -- build your first game in 15 minutes
-3. **[AI Setup](AI-Setup)** -- optional: install Python AI tools
+1.  **[Installation](Installation)** -- install the CLI and set up your environment
+2.  **[Getting Started](Getting-Started)** -- build your first game in 15 minutes
+3.  **[AI Setup](AI-Setup)** -- optional: install Python AI tools
 
 ## Documentation
 

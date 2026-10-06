@@ -35,7 +35,7 @@ amigo setup --gpu nvidia
 
 | Group       | Tools                                    | Used for                         |
 | ----------- | ---------------------------------------- | -------------------------------- |
-| `audio`     | Demucs, Basic Pitch, midi_to_tidalcycles | [Audio Pipeline](Audio-Pipeline) |
+| `audio`     | Demucs, Basic Pitch, midi\_to\_tidalcycles | [Audio Pipeline](Audio-Pipeline) |
 | `artgen`    | ComfyUI                                  | Sprite/tileset generation        |
 | `music-gen` | ACE-Step, AudioGen                       | AI music generation              |
 
@@ -49,13 +49,11 @@ amigo setup --gpu nvidia
 
 ## Directory Structure
 
-```
-~/.amigo/
-  bin/uv              # uv package manager
-  venv/               # Isolated Python venv
-  requirements/       # Generated requirement files
-  config.toml         # Setup status and configuration
-```
+    ~/.amigo/
+      bin/uv              # uv package manager
+      venv/               # Isolated Python venv
+      requirements/       # Generated requirement files
+      config.toml         # Setup status and configuration
 
 ## Check Status
 
@@ -83,8 +81,8 @@ Amigo Python Toolchain Status
 
 `amigo setup` uses [uv](https://docs.astral.sh/uv/) as Python manager:
 
-1. **Install uv** -- single-binary download (~15 MB)
-2. **Install Python** -- `uv python install 3.11`
-3. **Create venv** -- isolated in `~/.amigo/venv/`
-4. **Install packages** -- separate requirements per tool group
-5. **Verify** -- import check for each tool
+1.  **Install uv** -- single-binary download (~15 MB)
+2.  **Install Python** -- `uv python install 3.11`
+3.  **Create venv** -- isolated in `~/.amigo/venv/`
+4.  **Install packages** -- separate requirements per tool group
+5.  **Verify** -- import check for each tool

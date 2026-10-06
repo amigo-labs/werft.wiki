@@ -4,9 +4,9 @@ Build your first Amigo game in 15 minutes.
 
 ## Prerequisites
 
-- **Rust toolchain** -- install via [rustup](https://rustup.rs/)
-- **GPU drivers** -- Vulkan, Metal, or DX12 capable GPU required for the wgpu renderer
-- **VS Code** + [rust-analyzer](https://marketplace.visualstudio.com/items?itemName=rust-lang.rust-analyzer) -- provides IntelliSense (autocomplete, go-to-definition, inline errors, hover docs) for the engine API
+*   **Rust toolchain** -- install via [rustup](https://rustup.rs/)
+*   **GPU drivers** -- Vulkan, Metal, or DX12 capable GPU required for the wgpu renderer
+*   **VS Code** + [rust-analyzer](https://marketplace.visualstudio.com/items?itemName=rust-lang.rust-analyzer) -- provides IntelliSense (autocomplete, go-to-definition, inline errors, hover docs) for the engine API
 
 See [Installation](Installation) for detailed setup instructions.
 
@@ -28,26 +28,24 @@ When VS Code opens, rust-analyzer will index the project automatically. You get 
 
 This generates a single crate (not a workspace) with the following structure:
 
-```
-my_game/
-  Cargo.toml
-  amigo.toml          # engine configuration
-  src/
-    main.rs           # entry point
-    scenes/
-      mod.rs
-      title_menu.rs   # title screen
-      gameplay.rs     # playable skeleton for the chosen template
-      pause_menu.rs   # pause overlay
-  assets/
-    sprites/
-    tilesets/
-    levels/
-    audio/
-    fonts/
-  .vscode/
-    tasks.json        # `amigo dev` as the default build task
-```
+    my_game/
+      Cargo.toml
+      amigo.toml          # engine configuration
+      src/
+        main.rs           # entry point
+        scenes/
+          mod.rs
+          title_menu.rs   # title screen
+          gameplay.rs     # playable skeleton for the chosen template
+          pause_menu.rs   # pause overlay
+      assets/
+        sprites/
+        tilesets/
+        levels/
+        audio/
+        fonts/
+      .vscode/
+        tasks.json        # `amigo dev` as the default build task
 
 `amigo new --template <name>` picks what `gameplay.rs` contains: a platformer has
 gravity and jumping, a tower defense has a build cursor and waves, and so on. Run
@@ -157,8 +155,8 @@ Edit `amigo.toml` to adjust window size, audio, rendering, and dev settings.
 
 ## Next Steps
 
-- [CLI Reference](CLI-Reference) -- all available commands
-- [Architecture](Architecture) -- how the engine is structured
-- [AI Setup](AI-Setup) -- optional AI asset pipelines
-- [Audio Pipeline](Audio-Pipeline) -- convert audio to chiptune notation
-- [Specifications](Specifications) -- detailed engine module docs
+*   [CLI Reference](CLI-Reference) -- all available commands
+*   [Architecture](Architecture) -- how the engine is structured
+*   [AI Setup](AI-Setup) -- optional AI asset pipelines
+*   [Audio Pipeline](Audio-Pipeline) -- convert audio to chiptune notation
+*   [Specifications](Specifications) -- detailed engine module docs

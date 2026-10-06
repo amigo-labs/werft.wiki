@@ -26,11 +26,11 @@ The binary is installed to `~/.amigo/bin/amigo`. On Windows the installer adds i
 
 | Platform | Architecture   | Pre-built binary |
 | -------- | -------------- | ---------------- |
-| Linux    | x86_64         | yes              |
+| Linux    | x86\_64         | yes              |
 | Linux    | aarch64 / ARM  | no — build from source |
-| macOS    | x86_64 (Intel) | yes              |
+| macOS    | x86\_64 (Intel) | yes              |
 | macOS    | aarch64 (Apple Silicon) | yes     |
-| Windows  | x86_64         | yes              |
+| Windows  | x86\_64         | yes              |
 | Windows  | ARM64          | no — build from source |
 
 ARM Linux and ARM64 Windows are absent because the engine's audio (`alsa`) and
@@ -66,8 +66,8 @@ error but is a missing `libudev.pc`.
 
 The `amigo` CLI alone is sufficient for `amigo setup` and `amigo pipeline`. To **create and build games** you also need:
 
-- **Rust toolchain** -- [rustup.rs](https://rustup.rs/)
-- **GPU drivers** -- Vulkan (Linux/Windows), Metal (macOS), or DX12 (Windows)
+*   **Rust toolchain** -- [rustup.rs](https://rustup.rs/)
+*   **GPU drivers** -- Vulkan (Linux/Windows), Metal (macOS), or DX12 (Windows)
 
 ### System Dependencies (Linux)
 

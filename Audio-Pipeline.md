@@ -6,24 +6,22 @@ The pipeline converts audio files into `.amigo.tidal` mini-notation that the eng
 
 ## Pipeline Stages
 
-```
-Audio (.wav/.ogg/.mp3)
-    |
-    v
-[1] Demucs (Stem Separation)
-    |  melody.wav, bass.wav, drums.wav, harmony.wav
-    v
-[2] Basic Pitch (Audio-to-MIDI)
-    |  melody.mid, bass.mid, drums.mid, harmony.mid
-    v
-[3] midi_to_tidalcycles (MIDI-to-Notation)
-    |  TidalCycles mini-notation per stem
-    v
-[4] Assembler (.amigo.tidal)
-    |  Metadata + stem definitions
-    v
-overworld.amigo.tidal
-```
+    Audio (.wav/.ogg/.mp3)
+        |
+        v
+    [1] Demucs (Stem Separation)
+        |  melody.wav, bass.wav, drums.wav, harmony.wav
+        v
+    [2] Basic Pitch (Audio-to-MIDI)
+        |  melody.mid, bass.mid, drums.mid, harmony.mid
+        v
+    [3] midi_to_tidalcycles (MIDI-to-Notation)
+        |  TidalCycles mini-notation per stem
+        v
+    [4] Assembler (.amigo.tidal)
+        |  Metadata + stem definitions
+        v
+    overworld.amigo.tidal
 
 ## Commands
 
@@ -90,22 +88,20 @@ merge_short_rests = true
 
 ## .amigo.tidal File Format
 
-```
--- amigo:meta
--- name: "overworld_theme"
--- bpm: 140
--- source: "ozzed_adventure.wav"
--- license: "CC-BY-4.0"
--- author: "Ozzed"
+    -- amigo:meta
+    -- name: "overworld_theme"
+    -- bpm: 140
+    -- source: "ozzed_adventure.wav"
+    -- license: "CC-BY-4.0"
+    -- author: "Ozzed"
 
--- amigo:stem melody
-d1 $ slow 8 $ n "c5 d5 e5 ~ g5 a5 g5 e5" # amp "0.8 0.7 0.9 0 0.8 0.7 0.9 0.8"
+    -- amigo:stem melody
+    d1 $ slow 8 $ n "c5 d5 e5 ~ g5 a5 g5 e5" # amp "0.8 0.7 0.9 0 0.8 0.7 0.9 0.8"
 
--- amigo:stem bass
-d2 $ slow 8 $ n "c3 ~ c3 ~ g2 ~ g2 ~" # amp "0.9!8"
+    -- amigo:stem bass
+    d2 $ slow 8 $ n "c3 ~ c3 ~ g2 ~ g2 ~" # amp "0.9!8"
 
--- amigo:stem percussion
-d3 $ slow 8 $ n "bd ~ sd ~ bd ~ sd bd"
-```
+    -- amigo:stem percussion
+    d3 $ slow 8 $ n "bd ~ sd ~ bd ~ sd bd"
 
 See [TidalCycles](TidalCycles) for the full notation reference.

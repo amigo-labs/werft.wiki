@@ -51,13 +51,11 @@ The engine ships preconfigured game-type modules in `amigo_core`:
 
 ## Workspace Structure
 
-```
-amigo-engine/
-  crates/              # Engine library crates
-  tools/               # CLI and external tool wrappers
-  examples/            # Demo projects
-  docs/
-    specs/             # Module specifications
-    wiki/              # GitHub Wiki source (auto-synced)
-  .github/workflows/   # CI, Release, Wiki-Sync
-```
+    amigo-engine/
+      crates/              # Engine library crates
+      tools/               # CLI and external tool wrappers
+      examples/            # Demo projects
+      docs/
+        specs/             # Module specifications
+        wiki/              # GitHub Wiki source (auto-synced)
+      .github/workflows/   # CI, Release, Wiki-Sync
